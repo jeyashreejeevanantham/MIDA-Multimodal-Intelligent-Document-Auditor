@@ -1,0 +1,10 @@
+streamlit==1.38.0
+easyocr==1.7.1
+opencv-python-headless==4.10.0.84
+Pillow==10.4.0
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+spacy==3.7.5
+joblib==1.4.2
+pdf2image==1.17.0
